@@ -1,0 +1,19 @@
+{
+  "name": "tavily-search-skill",
+  "version": "1.0.0",
+  "description": "Tavily Search API skill for OpenClaw",
+  "main": "cli.js",
+  "bin": {
+    "tavily-search": "./cli.js"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "@tavily/core": "^1.0.0",
+    "yargs": "^17.0.0"
+  },
+  "keywords": ["search", "tavily", "openclaw", "skill"],
+  "author": "OpenClaw",
+  "license": "MIT"
+}
